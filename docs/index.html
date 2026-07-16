@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heart Disease Risk — Explainable ML Demo</title>
+<meta name="description" content="An educational machine learning demo that estimates heart disease risk and explains every factor behind its prediction.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <h1>Heart Disease Risk Estimator</h1>
+    <p class="tagline">A random forest that shows its work — every prediction comes with a full explanation.</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="banner banner-warn" role="note">
+    <strong>Educational demo — not medical advice.</strong>
+    This model learned from 297 patients tested at the Cleveland Clinic in 1988. Those patients had all been
+    referred for heart testing, so they are <em>not</em> representative of the general public. Use this to learn how
+    machine learning works, not to make decisions about your health. If you are worried about your heart, talk to
+    a doctor. If you have chest pain or trouble breathing right now, call emergency services.
+  </div>
+
+  <main class="layout">
+
+    <!-- ─── Input form ─────────────────────────────────────── -->
+    <section class="card" aria-labelledby="form-heading">
+      <h2 id="form-heading">Your information</h2>
+
+      <div class="mode-toggle" role="radiogroup" aria-label="Model mode">
+        <button type="button" class="mode-btn is-active" data-mode="basic" role="radio" aria-checked="true">
+          <span class="mode-name">Basic</span>
+          <span class="mode-sub">No medical tests needed</span>
+        </button>
+        <button type="button" class="mode-btn" data-mode="clinical" role="radio" aria-checked="false">
+          <span class="mode-name">Clinical</span>
+          <span class="mode-sub">Needs test results</span>
+        </button>
+      </div>
+      <p class="mode-explain" id="mode-explain"></p>
+
+      <form id="risk-form" novalidate>
+
+        <div class="field">
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="18" max="100" value="55" required>
+          <p class="hint">The model learned from ages 29–77.</p>
+        </div>
+
+        <div class="field">
+          <label for="sex">Sex</label>
+          <select id="sex" name="sex">
+            <option value="1" selected>Male</option>
+            <option value="0">Female</option>
+          </select>
+          <p class="hint">Recorded as birth sex in the 1988 dataset, which offered only these two options.</p>
+        </div>
+
+        <div class="field">
+          <label for="cp">Chest pain type</label>
+          <select id="cp" name="cp">
+            <option value="1">Typical angina — predictable chest pain on exertion</option>
+            <option value="2">Atypical angina — chest pain, but unusual pattern</option>
+            <option value="3">Non-anginal pain — chest pain unrelated to the heart</option>
+            <option value="4" selected>Asymptomatic — no chest pain</option>
+          </select>
+          <p class="hint">
+            Heads up: “no chest pain” <em>raises</em> risk in this model. That looks backwards, and the
+            explanation below covers why.
+          </p>
+        </div>
+
+        <div class="field">
+          <label for="trestbps">Resting blood pressure <span class="unit">(mm Hg, the top number)</span></label>
+          <input type="number" id="trestbps" name="trestbps" min="80" max="220" value="130" required>
+          <p class="hint">The systolic number — the higher one, e.g. <strong>130</strong>/85.</p>
+        </div>
+
+        <div class="field">
+          <label for="chol">Serum cholesterol <span class="unit">(mg/dl)</span></label>
+          <input type="number" id="chol" name="chol" min="100" max="600" value="245" required>
+          <p class="hint">Total cholesterol from a blood test. Typical range 125–200.</p>
+        </div>
+
+        <div class="field">
+          <label for="fbs">Fasting blood sugar above 120 mg/dl?</label>
+          <select id="fbs" name="fbs">
+            <option value="0" selected>No</option>
+            <option value="1">Yes</option>
+          </select>
+          <p class="hint">Measured after not eating overnight. Often flagged as a diabetes marker.</p>
+        </div>
+
+        <div class="field">
+          <label for="exang">Chest pain brought on by exercise?</label>
+          <select id="exang" name="exang">
+            <option value="0" selected>No</option>
+            <option value="1">Yes</option>
+          </select>
+          <p class="hint">Do you get chest pain when you exert yourself, that eases when you rest?</p>
+        </div>
+
+        <!-- Clinical-only fields -->
+        <div class="clinical-only" hidden>
+          <div class="section-rule"><span>From your test results</span></div>
+
+          <div class="field">
+            <label for="thalach">Maximum heart rate achieved <span class="unit">(bpm)</span></label>
+            <input type="number" id="thalach" name="thalach" min="60" max="220" value="150">
+            <p class="hint">Peak heart rate during an exercise stress test.</p>
+          </div>
+
+          <div class="field">
+            <label for="restecg">Resting ECG result</label>
+            <select id="restecg" name="restecg">
+              <option value="0" selected>Normal</option>
+              <option value="1">ST-T wave abnormality</option>
+              <option value="2">Probable left ventricular hypertrophy</option>
+            </select>
+            <p class="hint">From an electrocardiogram taken at rest.</p>
+          </div>
+
+          <div class="field">
+            <label for="oldpeak">ST depression induced by exercise</label>
+            <input type="number" id="oldpeak" name="oldpeak" min="0" max="7" step="0.1" value="0.8">
+            <p class="hint">Labelled “oldpeak” or “ST depression” on a stress test report. Range 0–6.2.</p>
+          </div>
+
+          <div class="field">
+            <label for="slope">Slope of peak exercise ST segment</label>
+            <select id="slope" name="slope">
+              <option value="1">Upsloping</option>
+              <option value="2" selected>Flat</option>
+              <option value="3">Downsloping</option>
+            </select>
+            <p class="hint">Also from the stress test report.</p>
+          </div>
+
+          <div class="field">
+            <label for="ca">Major vessels seen by fluoroscopy</label>
+            <select id="ca" name="ca">
+              <option value="0" selected>0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+            </select>
+            <p class="hint">Number of major vessels (0–3) coloured during fluoroscopy.</p>
+          </div>
+
+          <div class="field">
+            <label for="thal">Thallium stress test result</label>
+            <select id="thal" name="thal">
+              <option value="3" selected>Normal</option>
+              <option value="6">Fixed defect</option>
+              <option value="7">Reversible defect</option>
+            </select>
+            <p class="hint">From a nuclear medicine scan.</p>
+          </div>
+        </div>
+
+        <div class="form-errors" id="form-errors" role="alert" hidden></div>
+
+        <button type="submit" class="submit-btn">Estimate risk</button>
+        <p class="privacy">
+          Everything runs inside your browser. Nothing you type is uploaded, stored, or seen by anyone —
+          there is no server to send it to.
+        </p>
+      </form>
+    </section>
+
+    <!-- ─── Results ────────────────────────────────────────── -->
+    <section class="card results-card" aria-labelledby="results-heading" aria-live="polite">
+      <h2 id="results-heading">Result &amp; explanation</h2>
+
+      <div id="placeholder" class="placeholder">
+        <p>Fill in the form and select <strong>Estimate risk</strong>.</p>
+        <p class="placeholder-sub">You'll get a probability plus a breakdown of every factor that moved it.</p>
+      </div>
+
+      <div id="results" hidden>
+        <div class="gauge-block">
+          <div class="gauge" id="gauge">
+            <svg viewBox="0 0 200 110" role="img" aria-labelledby="gauge-label">
+              <title id="gauge-label">Risk gauge</title>
+              <path class="gauge-track" d="M 15 100 A 85 85 0 0 1 185 100" />
+              <path class="gauge-fill" id="gauge-fill" d="M 15 100 A 85 85 0 0 1 185 100" />
+            </svg>
+            <div class="gauge-readout">
+              <span class="gauge-value" id="risk-value">—</span>
+              <span class="gauge-band" id="risk-band"></span>
+            </div>
+          </div>
+          <p class="gauge-caption" id="risk-caption"></p>
+        </div>
+
+        <div class="explain-block">
+          <h3>Why the model said this</h3>
+          <p class="explain-intro">
+            The model starts at the average rate for this dataset and each answer nudges it up or down.
+            The bars add up exactly to the final number.
+          </p>
+
+          <div class="waterfall" id="waterfall"></div>
+
+          <div class="math-check" id="math-check"></div>
+        </div>
+
+        <details class="detail-panel">
+          <summary>How this explanation is calculated</summary>
+          <p>
+            The forest is 200 decision trees. Each tree routes your answers down a path of yes/no splits,
+            and at every split the predicted risk shifts a little. That shift is credited to the feature the
+            split asked about. Adding those credits across all 200 trees gives each feature's contribution.
+          </p>
+          <p>
+            This is exact, not an approximation: the baseline plus every contribution reconstructs the
+            model's output precisely — which is what the arithmetic check above verifies.
+          </p>
+        </details>
+
+        <details class="detail-panel">
+          <summary>How accurate is this model?</summary>
+          <div id="metrics-table"></div>
+          <p class="metrics-note" id="metrics-note"></p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <section class="card notes-card">
+    <h2>What this model can and can't do</h2>
+    <div class="notes-grid">
+      <div>
+        <h3>Real limits worth knowing</h3>
+        <ul>
+          <li><strong>297 patients.</strong> Tiny by ML standards. Accuracy could shift by several points on different data.</li>
+          <li><strong>Collected in 1988.</strong> Treatment and diagnosis have moved on considerably since.</li>
+          <li><strong>Referred patients only.</strong> Everyone in the data was already being tested for heart problems, so the 46% baseline is far above the general population.</li>
+          <li><strong>Cleveland, Ohio.</strong> One hospital, one region, limited demographic diversity.</li>
+          <li><strong>Predicts a 1988 diagnosis</strong> of arterial narrowing — not whether someone will have a heart attack later.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Why "no chest pain" raises risk</h3>
+        <p>
+          The most counterintuitive thing here. Everyone in this dataset was referred for heart testing.
+          If you were sent for testing <em>despite</em> having no chest pain, something else prompted the
+          referral — a bad ECG, or serious risk factors.
+        </p>
+        <p>
+          So the model didn't learn "chest pain is protective." It learned a quirk of <em>who ends up in this
+          dataset</em>. That's selection bias, and it's exactly why explainability matters: the number alone
+          would hide it, but the breakdown makes it visible and lets you catch it.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>
+      Trained on the <a href="https://archive.ics.uci.edu/dataset/45/heart+disease" target="_blank" rel="noopener">UCI
+      Cleveland Heart Disease dataset</a>. Model runs entirely client-side. Educational use only — not a medical device.
+    </p>
+  </footer>
+
+</div>
+
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

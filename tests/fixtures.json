@@ -1,0 +1,5645 @@
+[
+  {
+    "inputs": {
+      "age": 63.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 145.0,
+      "chol": 233.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 150.0,
+      "oldpeak": 2.3,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.3468138590642394,
+    "clinical_proba": 0.4141561108777253
+  },
+  {
+    "inputs": {
+      "age": 67.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 160.0,
+      "chol": 286.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 108.0,
+      "oldpeak": 1.5,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.8971933201109462,
+    "clinical_proba": 0.8906724598930478
+  },
+  {
+    "inputs": {
+      "age": 67.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 229.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 129.0,
+      "oldpeak": 2.6,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8321269959274004,
+    "clinical_proba": 0.9416605514905626
+  },
+  {
+    "inputs": {
+      "age": 37.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 250.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 187.0,
+      "oldpeak": 3.5,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.06687758377333114,
+    "clinical_proba": 0.25274012343865293
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 204.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 172.0,
+      "oldpeak": 1.4,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.030375116486554506,
+    "clinical_proba": 0.03201552918965036
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 236.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 178.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.20749237667719125,
+    "clinical_proba": 0.061257799304593796
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 268.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 160.0,
+      "oldpeak": 3.6,
+      "slope": 3.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5558907616374228,
+    "clinical_proba": 0.7023173716440939
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 354.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 163.0,
+      "oldpeak": 0.6,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.6611391426250434,
+    "clinical_proba": 0.29695672861312356
+  },
+  {
+    "inputs": {
+      "age": 63.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 254.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 147.0,
+      "oldpeak": 1.4,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7440729729948272,
+    "clinical_proba": 0.9032457253122694
+  },
+  {
+    "inputs": {
+      "age": 53.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 203.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 155.0,
+      "oldpeak": 3.1,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7303722852332258,
+    "clinical_proba": 0.7563727476943422
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 192.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 148.0,
+      "oldpeak": 0.4,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.5275691711227491,
+    "clinical_proba": 0.3298813333271209
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 140.0,
+      "chol": 294.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 153.0,
+      "oldpeak": 1.3,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.12124021624954182,
+    "clinical_proba": 0.15432560354536054
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 256.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 142.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.5050619521703044,
+    "clinical_proba": 0.7594259025718003
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 263.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 173.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.13684151183367807,
+    "clinical_proba": 0.21401635679902328
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 172.0,
+      "chol": 199.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 162.0,
+      "oldpeak": 0.5,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.24043161835742488,
+    "clinical_proba": 0.1998081459128273
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 150.0,
+      "chol": 168.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 174.0,
+      "oldpeak": 1.6,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.3895017762408394,
+    "clinical_proba": 0.14374776433618
+  },
+  {
+    "inputs": {
+      "age": 48.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 110.0,
+      "chol": 229.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 168.0,
+      "oldpeak": 1.0,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.33278931900530573,
+    "clinical_proba": 0.40426845191384486
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 239.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 160.0,
+      "oldpeak": 1.2,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.441101323721632,
+    "clinical_proba": 0.15834997425636924
+  },
+  {
+    "inputs": {
+      "age": 48.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 275.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 139.0,
+      "oldpeak": 0.2,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.04961299493886195,
+    "clinical_proba": 0.13949283624871855
+  },
+  {
+    "inputs": {
+      "age": 49.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 266.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 171.0,
+      "oldpeak": 0.6,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1472745313056752,
+    "clinical_proba": 0.02998343273978605
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 110.0,
+      "chol": 211.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 144.0,
+      "oldpeak": 1.8,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.37086568980555784,
+    "clinical_proba": 0.40628657810198054
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 0.0,
+      "cp": 1.0,
+      "trestbps": 150.0,
+      "chol": 283.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 162.0,
+      "oldpeak": 1.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.307614991177916,
+    "clinical_proba": 0.16528045391817636
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 284.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 160.0,
+      "oldpeak": 1.8,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.6375022097878369,
+    "clinical_proba": 0.36636104751371773
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 132.0,
+      "chol": 224.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 173.0,
+      "oldpeak": 3.2,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5849127142897391,
+    "clinical_proba": 0.6807417720607422
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 206.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 132.0,
+      "oldpeak": 2.4,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8679176864395609,
+    "clinical_proba": 0.9908040674603175
+  },
+  {
+    "inputs": {
+      "age": 50.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 219.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 158.0,
+      "oldpeak": 1.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.05904323466660846,
+    "clinical_proba": 0.059091926047808385
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 340.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.2294431175988123,
+    "clinical_proba": 0.09850553409162606
+  },
+  {
+    "inputs": {
+      "age": 66.0,
+      "sex": 0.0,
+      "cp": 1.0,
+      "trestbps": 150.0,
+      "chol": 226.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 114.0,
+      "oldpeak": 2.6,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.18970099932670054,
+    "clinical_proba": 0.3827892125289571
+  },
+  {
+    "inputs": {
+      "age": 43.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 247.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 171.0,
+      "oldpeak": 1.5,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.4500985432155968,
+    "clinical_proba": 0.1629999248822503
+  },
+  {
+    "inputs": {
+      "age": 40.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 167.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 114.0,
+      "oldpeak": 2.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7397197633207462,
+    "clinical_proba": 0.8770864969018655
+  },
+  {
+    "inputs": {
+      "age": 69.0,
+      "sex": 0.0,
+      "cp": 1.0,
+      "trestbps": 140.0,
+      "chol": 239.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 151.0,
+      "oldpeak": 1.8,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1660993498973993,
+    "clinical_proba": 0.30301638127953917
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 117.0,
+      "chol": 230.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 160.0,
+      "oldpeak": 1.4,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.871550369691745,
+    "clinical_proba": 0.8259335944153741
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 335.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 158.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5257784186188914,
+    "clinical_proba": 0.2633666580876348
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 135.0,
+      "chol": 234.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 161.0,
+      "oldpeak": 0.5,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.591772654168998,
+    "clinical_proba": 0.4534121424682166
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 233.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 179.0,
+      "oldpeak": 0.4,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.28752244993013615,
+    "clinical_proba": 0.09613707557098305
+  },
+  {
+    "inputs": {
+      "age": 42.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 226.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 178.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.37374320712127035,
+    "clinical_proba": 0.11794025814477319
+  },
+  {
+    "inputs": {
+      "age": 43.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 177.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 120.0,
+      "oldpeak": 2.5,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7758214278136215,
+    "clinical_proba": 0.8997353298800327
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 276.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 112.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.932820526471826,
+    "clinical_proba": 0.9251101267153895
+  },
+  {
+    "inputs": {
+      "age": 55.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 132.0,
+      "chol": 353.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 132.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9045643059303612,
+    "clinical_proba": 0.9567099942541116
+  },
+  {
+    "inputs": {
+      "age": 61.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 150.0,
+      "chol": 243.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 137.0,
+      "oldpeak": 1.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.48579345110055505,
+    "clinical_proba": 0.44739845057669636
+  },
+  {
+    "inputs": {
+      "age": 65.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 225.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 114.0,
+      "oldpeak": 1.0,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5613080359404247,
+    "clinical_proba": 0.8608559104974546
+  },
+  {
+    "inputs": {
+      "age": 40.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 140.0,
+      "chol": 199.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 178.0,
+      "oldpeak": 1.4,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.25709072655265913,
+    "clinical_proba": 0.3467831802700224
+  },
+  {
+    "inputs": {
+      "age": 71.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 160.0,
+      "chol": 302.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 162.0,
+      "oldpeak": 0.4,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.23245652848517756,
+    "clinical_proba": 0.23628767766928188
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 150.0,
+      "chol": 212.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 157.0,
+      "oldpeak": 1.6,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.3630539873327151,
+    "clinical_proba": 0.19028341216788058
+  },
+  {
+    "inputs": {
+      "age": 61.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 330.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 169.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5135202693431437,
+    "clinical_proba": 0.3339987231253194
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 112.0,
+      "chol": 230.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 165.0,
+      "oldpeak": 2.5,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6386200459757541,
+    "clinical_proba": 0.7594027695814531
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 110.0,
+      "chol": 175.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 123.0,
+      "oldpeak": 0.6,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.3203226909758465,
+    "clinical_proba": 0.2037561639197197
+  },
+  {
+    "inputs": {
+      "age": 50.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 243.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 128.0,
+      "oldpeak": 2.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5325513303808452,
+    "clinical_proba": 0.8117318433343974
+  },
+  {
+    "inputs": {
+      "age": 65.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 417.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 157.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1761342879891755,
+    "clinical_proba": 0.22678998156033267
+  },
+  {
+    "inputs": {
+      "age": 53.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 197.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 152.0,
+      "oldpeak": 1.2,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.10577409770670687,
+    "clinical_proba": 0.10992547179128062
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 105.0,
+      "chol": 198.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 168.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.028430204088791683,
+    "clinical_proba": 0.17287643967696797
+  },
+  {
+    "inputs": {
+      "age": 65.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 177.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 140.0,
+      "oldpeak": 0.4,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.614918120938569,
+    "clinical_proba": 0.3891227030184413
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 112.0,
+      "chol": 290.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 153.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5825782372437421,
+    "clinical_proba": 0.5563639000533351
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 219.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 188.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.05090783459632111,
+    "clinical_proba": 0.020630334902380934
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 253.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 144.0,
+      "oldpeak": 1.4,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8963276922501677,
+    "clinical_proba": 0.8932276948197999
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 124.0,
+      "chol": 266.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 109.0,
+      "oldpeak": 2.2,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8754702171586863,
+    "clinical_proba": 0.9783023893139025
+  },
+  {
+    "inputs": {
+      "age": 50.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 233.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 163.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.3174617521847758,
+    "clinical_proba": 0.5936226164440696
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 172.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 158.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.535120170424811,
+    "clinical_proba": 0.49777687330686476
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 125.0,
+      "chol": 273.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 152.0,
+      "oldpeak": 0.5,
+      "slope": 3.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.16254019144118628,
+    "clinical_proba": 0.3034106682125067
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 125.0,
+      "chol": 213.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 125.0,
+      "oldpeak": 1.4,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.2578619415959167,
+    "clinical_proba": 0.4517034630101581
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 305.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 142.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6850836538598124,
+    "clinical_proba": 0.8578879917176794
+  },
+  {
+    "inputs": {
+      "age": 46.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 142.0,
+      "chol": 177.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 160.0,
+      "oldpeak": 1.4,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.20810711227197298,
+    "clinical_proba": 0.1739160361412305
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 128.0,
+      "chol": 216.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 131.0,
+      "oldpeak": 2.2,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8378866598399489,
+    "clinical_proba": 0.9798376742044503
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 135.0,
+      "chol": 304.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 170.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.07235680153236522,
+    "clinical_proba": 0.03801324021083105
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 188.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 113.0,
+      "oldpeak": 1.4,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5912129749722442,
+    "clinical_proba": 0.8913993547302366
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 145.0,
+      "chol": 282.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 142.0,
+      "oldpeak": 2.8,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9589617924400311,
+    "clinical_proba": 0.9959163995726495
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 185.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 155.0,
+      "oldpeak": 3.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.4772260935716622,
+    "clinical_proba": 0.45494283778077876
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 150.0,
+      "chol": 232.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 165.0,
+      "oldpeak": 1.6,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.3136329099356937,
+    "clinical_proba": 0.3050129007988915
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 170.0,
+      "chol": 326.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 140.0,
+      "oldpeak": 3.4,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9134899377334889,
+    "clinical_proba": 0.9208737727172956
+  },
+  {
+    "inputs": {
+      "age": 46.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 150.0,
+      "chol": 231.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 147.0,
+      "oldpeak": 3.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.36029851758168774,
+    "clinical_proba": 0.4208081515577646
+  },
+  {
+    "inputs": {
+      "age": 65.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 155.0,
+      "chol": 269.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 148.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.2065833343960224,
+    "clinical_proba": 0.15097586818107941
+  },
+  {
+    "inputs": {
+      "age": 67.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 125.0,
+      "chol": 254.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 163.0,
+      "oldpeak": 0.2,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7497438653800836,
+    "clinical_proba": 0.7640503464416707
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 267.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 99.0,
+      "oldpeak": 1.8,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.905338459598483,
+    "clinical_proba": 0.9517905174031334
+  },
+  {
+    "inputs": {
+      "age": 65.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 248.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 158.0,
+      "oldpeak": 0.6,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.6902683636071744,
+    "clinical_proba": 0.7773002357289964
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 197.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 177.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5220683169074843,
+    "clinical_proba": 0.5309075235909605
+  },
+  {
+    "inputs": {
+      "age": 65.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 160.0,
+      "chol": 360.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 151.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.22358377185584202,
+    "clinical_proba": 0.22257221883335124
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 125.0,
+      "chol": 258.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 141.0,
+      "oldpeak": 2.8,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9136528467054623,
+    "clinical_proba": 0.9807754447672211
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 308.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 142.0,
+      "oldpeak": 1.5,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.06658541539860698,
+    "clinical_proba": 0.27701973267315777
+  },
+  {
+    "inputs": {
+      "age": 48.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 245.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 180.0,
+      "oldpeak": 0.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.12737782099002098,
+    "clinical_proba": 0.051065969171918704
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 270.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 111.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9215368555305354,
+    "clinical_proba": 0.8135675405507693
+  },
+  {
+    "inputs": {
+      "age": 45.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 104.0,
+      "chol": 208.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 148.0,
+      "oldpeak": 3.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5671581758069533,
+    "clinical_proba": 0.4465467630172544
+  },
+  {
+    "inputs": {
+      "age": 53.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 264.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 143.0,
+      "oldpeak": 0.4,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.2383164509583681,
+    "clinical_proba": 0.16450888364946026
+  },
+  {
+    "inputs": {
+      "age": 39.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 321.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 182.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1746198528278191,
+    "clinical_proba": 0.09328094491328504
+  },
+  {
+    "inputs": {
+      "age": 68.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 180.0,
+      "chol": 274.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 150.0,
+      "oldpeak": 1.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6809668610708735,
+    "clinical_proba": 0.6679643634589075
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 325.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 172.0,
+      "oldpeak": 0.2,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.17194284482919056,
+    "clinical_proba": 0.05706508164643494
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 235.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 180.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1965223237033265,
+    "clinical_proba": 0.04723076592560607
+  },
+  {
+    "inputs": {
+      "age": 47.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 138.0,
+      "chol": 257.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 156.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.19255488553471392,
+    "clinical_proba": 0.10676007221872812
+  },
+  {
+    "inputs": {
+      "age": 53.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 138.0,
+      "chol": 234.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 160.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.23365398278951127,
+    "clinical_proba": 0.12491217756518637
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 256.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 149.0,
+      "oldpeak": 0.5,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.05468495034695233,
+    "clinical_proba": 0.055585962484425766
+  },
+  {
+    "inputs": {
+      "age": 66.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 302.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 151.0,
+      "oldpeak": 0.4,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.6776999917742608,
+    "clinical_proba": 0.364172759374918
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 160.0,
+      "chol": 164.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 145.0,
+      "oldpeak": 6.2,
+      "slope": 3.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6272276804406611,
+    "clinical_proba": 0.8799309435655219
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 231.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 146.0,
+      "oldpeak": 1.8,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5542950943731415,
+    "clinical_proba": 0.7156122151927878
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 108.0,
+      "chol": 141.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 175.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.08884060470918312,
+    "clinical_proba": 0.04851486711285304
+  },
+  {
+    "inputs": {
+      "age": 63.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 135.0,
+      "chol": 252.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.2269800448071022,
+    "clinical_proba": 0.10375222599621271
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 128.0,
+      "chol": 255.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 161.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.790721099084327,
+    "clinical_proba": 0.7266222949652834
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 239.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 142.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8165290788095164,
+    "clinical_proba": 0.9196308450858569
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 258.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 157.0,
+      "oldpeak": 2.6,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6844643468587829,
+    "clinical_proba": 0.8859299600802957
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 134.0,
+      "chol": 201.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 158.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.12035101080672499,
+    "clinical_proba": 0.27245065671809693
+  },
+  {
+    "inputs": {
+      "age": 48.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 122.0,
+      "chol": 222.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 186.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5048392660005309,
+    "clinical_proba": 0.11809816036682014
+  },
+  {
+    "inputs": {
+      "age": 45.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 115.0,
+      "chol": 260.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 185.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.46715187803363706,
+    "clinical_proba": 0.13206303576919556
+  },
+  {
+    "inputs": {
+      "age": 34.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 118.0,
+      "chol": 182.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 174.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.17955968829703609,
+    "clinical_proba": 0.04852278514537465
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 128.0,
+      "chol": 303.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 159.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.39665657575985064,
+    "clinical_proba": 0.38012074587993716
+  },
+  {
+    "inputs": {
+      "age": 71.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 110.0,
+      "chol": 265.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 130.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.17372674190180207,
+    "clinical_proba": 0.21189956092145984
+  },
+  {
+    "inputs": {
+      "age": 49.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 188.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 139.0,
+      "oldpeak": 2.0,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.30554618842558584,
+    "clinical_proba": 0.753915930324406
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 108.0,
+      "chol": 309.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 156.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.21147330585741705,
+    "clinical_proba": 0.2476998441493063
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 177.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 162.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8615136629948563,
+    "clinical_proba": 0.7218651673181741
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 128.0,
+      "chol": 229.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 150.0,
+      "oldpeak": 0.4,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5910351279060954,
+    "clinical_proba": 0.6756769006783664
+  },
+  {
+    "inputs": {
+      "age": 61.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 260.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 140.0,
+      "oldpeak": 3.6,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8990739810074326,
+    "clinical_proba": 0.9554473555769996
+  },
+  {
+    "inputs": {
+      "age": 39.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 118.0,
+      "chol": 219.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 140.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5153982414892665,
+    "clinical_proba": 0.7243091615341999
+  },
+  {
+    "inputs": {
+      "age": 61.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 145.0,
+      "chol": 307.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 146.0,
+      "oldpeak": 1.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8343823841665103,
+    "clinical_proba": 0.8611689101134392
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 125.0,
+      "chol": 249.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 144.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.9005700052642007,
+    "clinical_proba": 0.7852678426879279
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 118.0,
+      "chol": 186.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 190.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.2217872788865143,
+    "clinical_proba": 0.15174723920598934
+  },
+  {
+    "inputs": {
+      "age": 43.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 132.0,
+      "chol": 341.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 136.0,
+      "oldpeak": 3.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6627878241432815,
+    "clinical_proba": 0.9132973609432251
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 263.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 97.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.34392836527748144,
+    "clinical_proba": 0.7582821766726565
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 135.0,
+      "chol": 203.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 132.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.08206317654326525,
+    "clinical_proba": 0.31295356870268454
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 211.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 165.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.3732461258687005,
+    "clinical_proba": 0.15232317415069116
+  },
+  {
+    "inputs": {
+      "age": 35.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 138.0,
+      "chol": 183.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 182.0,
+      "oldpeak": 1.4,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.2629249387941072,
+    "clinical_proba": 0.10008942946807854
+  },
+  {
+    "inputs": {
+      "age": 63.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 330.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 132.0,
+      "oldpeak": 1.8,
+      "slope": 1.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9107823329125552,
+    "clinical_proba": 0.9279947298680853
+  },
+  {
+    "inputs": {
+      "age": 65.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 135.0,
+      "chol": 254.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 127.0,
+      "oldpeak": 2.8,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.716847271546015,
+    "clinical_proba": 0.9178518790828194
+  },
+  {
+    "inputs": {
+      "age": 48.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 256.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 150.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7865478237847333,
+    "clinical_proba": 0.7891674310596518
+  },
+  {
+    "inputs": {
+      "age": 63.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 407.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 154.0,
+      "oldpeak": 4.0,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.643611909569998,
+    "clinical_proba": 0.8737229309982666
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 100.0,
+      "chol": 222.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 143.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.257909603864256,
+    "clinical_proba": 0.2780646997051796
+  },
+  {
+    "inputs": {
+      "age": 55.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 217.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 111.0,
+      "oldpeak": 5.6,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7627185523939037,
+    "clinical_proba": 0.898604891003464
+  },
+  {
+    "inputs": {
+      "age": 65.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 138.0,
+      "chol": 282.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 174.0,
+      "oldpeak": 1.4,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.549996925003699,
+    "clinical_proba": 0.5503416565841688
+  },
+  {
+    "inputs": {
+      "age": 45.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 234.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 175.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.07070445594726409,
+    "clinical_proba": 0.04951951716481347
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 200.0,
+      "chol": 288.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 133.0,
+      "oldpeak": 4.0,
+      "slope": 3.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8483265314529962,
+    "clinical_proba": 0.9668739142801644
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 239.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 126.0,
+      "oldpeak": 2.8,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.760967652855863,
+    "clinical_proba": 0.9354377124423567
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 220.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 170.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.09462249557818414,
+    "clinical_proba": 0.01298727056862388
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 124.0,
+      "chol": 209.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.37646137288189313,
+    "clinical_proba": 0.20669156635879726
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 258.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 147.0,
+      "oldpeak": 0.4,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.17234391615140093,
+    "clinical_proba": 0.3281509653916775
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 94.0,
+      "chol": 227.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 154.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.2684888371309892,
+    "clinical_proba": 0.41785887067364214
+  },
+  {
+    "inputs": {
+      "age": 29.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 204.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 202.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.04701081671768558,
+    "clinical_proba": 0.02395923064432015
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 261.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 186.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.6864211522842806,
+    "clinical_proba": 0.20955882762353983
+  },
+  {
+    "inputs": {
+      "age": 43.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 122.0,
+      "chol": 213.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 165.0,
+      "oldpeak": 0.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.019861701283211207,
+    "clinical_proba": 0.019263423703321406
+  },
+  {
+    "inputs": {
+      "age": 55.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 135.0,
+      "chol": 250.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 161.0,
+      "oldpeak": 1.4,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.09446268697813717,
+    "clinical_proba": 0.09933295752450164
+  },
+  {
+    "inputs": {
+      "age": 70.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 145.0,
+      "chol": 174.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 125.0,
+      "oldpeak": 2.6,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8673833831522757,
+    "clinical_proba": 0.8789781836464933
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 281.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 103.0,
+      "oldpeak": 1.4,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6152125389323763,
+    "clinical_proba": 0.8293401778282778
+  },
+  {
+    "inputs": {
+      "age": 35.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 198.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 130.0,
+      "oldpeak": 1.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7783872370044307,
+    "clinical_proba": 0.8705977046483673
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 125.0,
+      "chol": 245.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 166.0,
+      "oldpeak": 2.4,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.11246695158273816,
+    "clinical_proba": 0.19710528935933347
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 140.0,
+      "chol": 221.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 164.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.4136232726693472,
+    "clinical_proba": 0.20427603938494684
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 170.0,
+      "chol": 288.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 159.0,
+      "oldpeak": 0.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6380269891975555,
+    "clinical_proba": 0.45261578430225824
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 128.0,
+      "chol": 205.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 184.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.0662053509740489,
+    "clinical_proba": 0.01556663564798896
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 125.0,
+      "chol": 309.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 131.0,
+      "oldpeak": 1.8,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6504090250706953,
+    "clinical_proba": 0.7450750505308993
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 105.0,
+      "chol": 240.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 154.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.48999828601599377,
+    "clinical_proba": 0.40214826686583494
+  },
+  {
+    "inputs": {
+      "age": 47.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 108.0,
+      "chol": 243.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.30815539446490553,
+    "clinical_proba": 0.19803244759611136
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 165.0,
+      "chol": 289.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 124.0,
+      "oldpeak": 1.0,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.758097321014072,
+    "clinical_proba": 0.9290765876960728
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 112.0,
+      "chol": 250.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 179.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.16805495551579583,
+    "clinical_proba": 0.052539643277614234
+  },
+  {
+    "inputs": {
+      "age": 45.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 128.0,
+      "chol": 308.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 170.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.12842549007705858,
+    "clinical_proba": 0.049651305598351625
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 102.0,
+      "chol": 318.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 160.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1974282380180833,
+    "clinical_proba": 0.19421313712031674
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 152.0,
+      "chol": 298.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 178.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.24316896662964954,
+    "clinical_proba": 0.34556260650740045
+  },
+  {
+    "inputs": {
+      "age": 42.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 102.0,
+      "chol": 265.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 122.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.23390289730356068,
+    "clinical_proba": 0.22454917607762043
+  },
+  {
+    "inputs": {
+      "age": 67.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 115.0,
+      "chol": 564.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 160.0,
+      "oldpeak": 1.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.1538228171866897,
+    "clinical_proba": 0.37875618311212356
+  },
+  {
+    "inputs": {
+      "age": 55.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 160.0,
+      "chol": 289.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 145.0,
+      "oldpeak": 0.8,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9352402034929185,
+    "clinical_proba": 0.9621967927905429
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 246.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 96.0,
+      "oldpeak": 2.2,
+      "slope": 3.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.8642844983463688,
+    "clinical_proba": 0.8883549936905201
+  },
+  {
+    "inputs": {
+      "age": 70.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 322.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 109.0,
+      "oldpeak": 2.4,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.7145369636081956,
+    "clinical_proba": 0.829161631626028
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 299.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 173.0,
+      "oldpeak": 1.6,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8631452358021023,
+    "clinical_proba": 0.6972571990273231
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 125.0,
+      "chol": 300.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 171.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7572291473326029,
+    "clinical_proba": 0.7948651716960218
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 293.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 170.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7606594452742601,
+    "clinical_proba": 0.9080943412193092
+  },
+  {
+    "inputs": {
+      "age": 68.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 118.0,
+      "chol": 277.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 151.0,
+      "oldpeak": 1.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5328119337124787,
+    "clinical_proba": 0.5088135253805212
+  },
+  {
+    "inputs": {
+      "age": 46.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 101.0,
+      "chol": 197.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 156.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.13930247983561986,
+    "clinical_proba": 0.21780435111801108
+  },
+  {
+    "inputs": {
+      "age": 77.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 125.0,
+      "chol": 304.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 162.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 3.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.8826632836405348,
+    "clinical_proba": 0.6727457369019869
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 110.0,
+      "chol": 214.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 158.0,
+      "oldpeak": 1.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.07257561479713438,
+    "clinical_proba": 0.0652551961926962
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 100.0,
+      "chol": 248.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 122.0,
+      "oldpeak": 1.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.35129290564084004,
+    "clinical_proba": 0.3049093391558564
+  },
+  {
+    "inputs": {
+      "age": 48.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 124.0,
+      "chol": 255.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 175.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.14988127156338316,
+    "clinical_proba": 0.24356962281392053
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 132.0,
+      "chol": 207.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 168.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7365150788862533,
+    "clinical_proba": 0.4535231198449841
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 132.0,
+      "chol": 288.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 159.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.3136262971695465,
+    "clinical_proba": 0.22667922726783032
+  },
+  {
+    "inputs": {
+      "age": 35.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 126.0,
+      "chol": 282.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 156.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8713821490429123,
+    "clinical_proba": 0.6394768008172478
+  },
+  {
+    "inputs": {
+      "age": 45.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 112.0,
+      "chol": 160.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 138.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.08253871676266447,
+    "clinical_proba": 0.10860986021202734
+  },
+  {
+    "inputs": {
+      "age": 70.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 160.0,
+      "chol": 269.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 112.0,
+      "oldpeak": 2.9,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6680863325308288,
+    "clinical_proba": 0.8456422716645239
+  },
+  {
+    "inputs": {
+      "age": 53.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 142.0,
+      "chol": 226.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 111.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6400556207960117,
+    "clinical_proba": 0.5596554910947327
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 174.0,
+      "chol": 249.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 143.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.8430263688873673,
+    "clinical_proba": 0.5582068331780019
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 394.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 157.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5592369756715153,
+    "clinical_proba": 0.38506529193098304
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 145.0,
+      "chol": 212.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 132.0,
+      "oldpeak": 2.0,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.7170550236989713,
+    "clinical_proba": 0.8799518343427013
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 152.0,
+      "chol": 274.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 88.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9252518035281032,
+    "clinical_proba": 0.9703001686995495
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 108.0,
+      "chol": 233.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 147.0,
+      "oldpeak": 0.1,
+      "slope": 1.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.48451661212757,
+    "clinical_proba": 0.5917523225736663
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 132.0,
+      "chol": 184.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 105.0,
+      "oldpeak": 2.1,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.8241175768784571,
+    "clinical_proba": 0.9604283224085854
+  },
+  {
+    "inputs": {
+      "age": 43.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 315.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 162.0,
+      "oldpeak": 1.9,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.08873473168815843,
+    "clinical_proba": 0.30010971567132577
+  },
+  {
+    "inputs": {
+      "age": 53.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 246.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 173.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 3.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.10595148817188002,
+    "clinical_proba": 0.2779947267193592
+  },
+  {
+    "inputs": {
+      "age": 48.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 124.0,
+      "chol": 274.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 166.0,
+      "oldpeak": 0.5,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6121753952752086,
+    "clinical_proba": 0.5934838817368601
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 134.0,
+      "chol": 409.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 150.0,
+      "oldpeak": 1.9,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7530578034008328,
+    "clinical_proba": 0.9174673661714102
+  },
+  {
+    "inputs": {
+      "age": 42.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 148.0,
+      "chol": 244.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 178.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.17684761859940426,
+    "clinical_proba": 0.3104940146046765
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 178.0,
+      "chol": 270.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 145.0,
+      "oldpeak": 4.2,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5645039236193428,
+    "clinical_proba": 0.5734646384854397
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 158.0,
+      "chol": 305.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 161.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.6974606492964551,
+    "clinical_proba": 0.4225800478177122
+  },
+  {
+    "inputs": {
+      "age": 63.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 140.0,
+      "chol": 195.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 179.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.19058607092220167,
+    "clinical_proba": 0.21428713899227256
+  },
+  {
+    "inputs": {
+      "age": 42.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 240.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 194.0,
+      "oldpeak": 0.8,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.11813444277690065,
+    "clinical_proba": 0.31378401482530577
+  },
+  {
+    "inputs": {
+      "age": 66.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 160.0,
+      "chol": 246.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 120.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.6140937869796199,
+    "clinical_proba": 0.7171515249503116
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 192.0,
+      "chol": 283.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 195.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.37098716582475005,
+    "clinical_proba": 0.5331938258849704
+  },
+  {
+    "inputs": {
+      "age": 69.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 254.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 146.0,
+      "oldpeak": 2.0,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.567928455797541,
+    "clinical_proba": 0.7860689535030673
+  },
+  {
+    "inputs": {
+      "age": 50.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 129.0,
+      "chol": 196.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1686125838464701,
+    "clinical_proba": 0.02700263428986995
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 298.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 122.0,
+      "oldpeak": 4.2,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8631452358021023,
+    "clinical_proba": 0.9697195106879704
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 138.0,
+      "chol": 294.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 106.0,
+      "oldpeak": 1.9,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5932797913570489,
+    "clinical_proba": 0.734886737703301
+  },
+  {
+    "inputs": {
+      "age": 68.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 211.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 115.0,
+      "oldpeak": 1.5,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1546595766870605,
+    "clinical_proba": 0.2094669618083268
+  },
+  {
+    "inputs": {
+      "age": 67.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 100.0,
+      "chol": 299.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 125.0,
+      "oldpeak": 0.9,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.8083055870647773,
+    "clinical_proba": 0.8306457647744413
+  },
+  {
+    "inputs": {
+      "age": 69.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 160.0,
+      "chol": 234.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 131.0,
+      "oldpeak": 0.1,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.37890123445115037,
+    "clinical_proba": 0.45834548254033547
+  },
+  {
+    "inputs": {
+      "age": 45.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 138.0,
+      "chol": 236.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 152.0,
+      "oldpeak": 0.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.4584550969124303,
+    "clinical_proba": 0.24275181593002804
+  },
+  {
+    "inputs": {
+      "age": 50.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 244.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 162.0,
+      "oldpeak": 1.1,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.058442249666333435,
+    "clinical_proba": 0.028249226446817294
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 160.0,
+      "chol": 273.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 125.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.6043199222697405,
+    "clinical_proba": 0.42918885307009447
+  },
+  {
+    "inputs": {
+      "age": 50.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 254.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 159.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.26895933759529506,
+    "clinical_proba": 0.15183518388892794
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 180.0,
+      "chol": 325.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 154.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.7288145019288129,
+    "clinical_proba": 0.4191544051196237
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 150.0,
+      "chol": 126.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 173.0,
+      "oldpeak": 0.2,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.307059845235828,
+    "clinical_proba": 0.4398969624365406
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 313.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 133.0,
+      "oldpeak": 0.2,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.15548980087210626,
+    "clinical_proba": 0.3501546533102261
+  },
+  {
+    "inputs": {
+      "age": 43.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 211.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 161.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.4688323759693376,
+    "clinical_proba": 0.42960905209299055
+  },
+  {
+    "inputs": {
+      "age": 45.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 142.0,
+      "chol": 309.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 147.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 3.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8281817981663778,
+    "clinical_proba": 0.8293623541491186
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 128.0,
+      "chol": 259.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 130.0,
+      "oldpeak": 3.0,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8803547717882766,
+    "clinical_proba": 0.9873374938292702
+  },
+  {
+    "inputs": {
+      "age": 50.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 144.0,
+      "chol": 200.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 126.0,
+      "oldpeak": 0.9,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7369200612362197,
+    "clinical_proba": 0.8383549314471963
+  },
+  {
+    "inputs": {
+      "age": 55.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 262.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 155.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.17004815672492415,
+    "clinical_proba": 0.09499800956732725
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 150.0,
+      "chol": 244.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 154.0,
+      "oldpeak": 1.4,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.8207964505416147,
+    "clinical_proba": 0.5248756551648384
+  },
+  {
+    "inputs": {
+      "age": 37.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 215.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 170.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.02161351564531969,
+    "clinical_proba": 0.00787772675086108
+  },
+  {
+    "inputs": {
+      "age": 38.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 120.0,
+      "chol": 231.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 182.0,
+      "oldpeak": 3.8,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.3468056311156452,
+    "clinical_proba": 0.5541859220071292
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 214.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 168.0,
+      "oldpeak": 2.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.07810312030642756,
+    "clinical_proba": 0.17993989078731723
+  },
+  {
+    "inputs": {
+      "age": 66.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 178.0,
+      "chol": 228.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 165.0,
+      "oldpeak": 1.0,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7548583073875661,
+    "clinical_proba": 0.8264846585816852
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 112.0,
+      "chol": 230.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 160.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5580945319201956,
+    "clinical_proba": 0.5493809934200086
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 120.0,
+      "chol": 193.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 162.0,
+      "oldpeak": 1.9,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.18591515173289228,
+    "clinical_proba": 0.3037168397263212
+  },
+  {
+    "inputs": {
+      "age": 46.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 105.0,
+      "chol": 204.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.04028566806925565,
+    "clinical_proba": 0.030340990238581087
+  },
+  {
+    "inputs": {
+      "age": 46.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 138.0,
+      "chol": 243.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.4712989450577492,
+    "clinical_proba": 0.2433364012793193
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 303.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 122.0,
+      "oldpeak": 2.0,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.4121307327101861,
+    "clinical_proba": 0.6064707049056892
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 138.0,
+      "chol": 271.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 182.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5955956022711577,
+    "clinical_proba": 0.2387322398343942
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 112.0,
+      "chol": 268.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.21341562685230783,
+    "clinical_proba": 0.09143368776508277
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 108.0,
+      "chol": 267.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 167.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.0657958314677187,
+    "clinical_proba": 0.0455802738716147
+  },
+  {
+    "inputs": {
+      "age": 39.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 94.0,
+      "chol": 199.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 179.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.02970910340155323,
+    "clinical_proba": 0.029879757027347877
+  },
+  {
+    "inputs": {
+      "age": 53.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 123.0,
+      "chol": 282.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 95.0,
+      "oldpeak": 2.0,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9127689470729723,
+    "clinical_proba": 0.9734625947238178
+  },
+  {
+    "inputs": {
+      "age": 63.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 108.0,
+      "chol": 269.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 169.0,
+      "oldpeak": 1.8,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.6779228193728984,
+    "clinical_proba": 0.7087394184655215
+  },
+  {
+    "inputs": {
+      "age": 34.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 118.0,
+      "chol": 210.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 192.0,
+      "oldpeak": 0.7,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.02390519460007252,
+    "clinical_proba": 0.012546449368113109
+  },
+  {
+    "inputs": {
+      "age": 47.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 112.0,
+      "chol": 204.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 143.0,
+      "oldpeak": 0.1,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5115123298862497,
+    "clinical_proba": 0.2267092505432785
+  },
+  {
+    "inputs": {
+      "age": 67.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 152.0,
+      "chol": 277.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 172.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1866628023314686,
+    "clinical_proba": 0.14360717731215097
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 206.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 108.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.7569616321398088,
+    "clinical_proba": 0.7269567350863787
+  },
+  {
+    "inputs": {
+      "age": 66.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 112.0,
+      "chol": 212.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 132.0,
+      "oldpeak": 0.1,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.7833034175449989,
+    "clinical_proba": 0.6959325674325673
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 136.0,
+      "chol": 196.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 169.0,
+      "oldpeak": 0.1,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.05179186506713515,
+    "clinical_proba": 0.04713017153881923
+  },
+  {
+    "inputs": {
+      "age": 55.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 180.0,
+      "chol": 327.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 1.0,
+      "thalach": 117.0,
+      "oldpeak": 3.4,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.8068128821619079,
+    "clinical_proba": 0.7248447867277201
+  },
+  {
+    "inputs": {
+      "age": 49.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 118.0,
+      "chol": 149.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 126.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 3.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.34171809117678065,
+    "clinical_proba": 0.47068637449152173
+  },
+  {
+    "inputs": {
+      "age": 74.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 269.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 121.0,
+      "oldpeak": 0.2,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.3325592253801971,
+    "clinical_proba": 0.33515171389068454
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 160.0,
+      "chol": 201.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.18278407497057128,
+    "clinical_proba": 0.20218222825113885
+  },
+  {
+    "inputs": {
+      "age": 54.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 122.0,
+      "chol": 286.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 116.0,
+      "oldpeak": 3.2,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.9265054114474502,
+    "clinical_proba": 0.8679926593014828
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 283.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 103.0,
+      "oldpeak": 1.6,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.9350934883932328,
+    "clinical_proba": 0.920495346319132
+  },
+  {
+    "inputs": {
+      "age": 46.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 249.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 144.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5191859602870212,
+    "clinical_proba": 0.6586404950183976
+  },
+  {
+    "inputs": {
+      "age": 49.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 134.0,
+      "chol": 271.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 162.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.055474892418420255,
+    "clinical_proba": 0.03747828098656103
+  },
+  {
+    "inputs": {
+      "age": 42.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 295.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 162.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.14233122244724447,
+    "clinical_proba": 0.05675218482103814
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 110.0,
+      "chol": 235.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 153.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.20854630430586696,
+    "clinical_proba": 0.1498832995219632
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 126.0,
+      "chol": 306.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.04335927638035211,
+    "clinical_proba": 0.03431647863906948
+  },
+  {
+    "inputs": {
+      "age": 49.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 269.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.2631006522833589,
+    "clinical_proba": 0.10227023489528315
+  },
+  {
+    "inputs": {
+      "age": 61.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 134.0,
+      "chol": 234.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 145.0,
+      "oldpeak": 2.6,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5607100159910727,
+    "clinical_proba": 0.6427194603427189
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 178.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 96.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.22028028490471147,
+    "clinical_proba": 0.18096293412376496
+  },
+  {
+    "inputs": {
+      "age": 67.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 237.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 71.0,
+      "oldpeak": 1.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.6761370505188183,
+    "clinical_proba": 0.5229016288793764
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 100.0,
+      "chol": 234.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 156.0,
+      "oldpeak": 0.1,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6389035145275485,
+    "clinical_proba": 0.6792506265537159
+  },
+  {
+    "inputs": {
+      "age": 47.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 275.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 118.0,
+      "oldpeak": 1.0,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.8044858497729791,
+    "clinical_proba": 0.7810630384837038
+  },
+  {
+    "inputs": {
+      "age": 52.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 125.0,
+      "chol": 212.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 168.0,
+      "oldpeak": 1.0,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.5560968878477812,
+    "clinical_proba": 0.7584754788725055
+  },
+  {
+    "inputs": {
+      "age": 62.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 128.0,
+      "chol": 208.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 140.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.35710508949395153,
+    "clinical_proba": 0.19546239600462814
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 201.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 126.0,
+      "oldpeak": 1.5,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.7259067184262586,
+    "clinical_proba": 0.6684257182670156
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 146.0,
+      "chol": 218.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 105.0,
+      "oldpeak": 2.0,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7024888265648659,
+    "clinical_proba": 0.9374601163084136
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 128.0,
+      "chol": 263.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 105.0,
+      "oldpeak": 0.2,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8112531897593201,
+    "clinical_proba": 0.7652737801675745
+  },
+  {
+    "inputs": {
+      "age": 51.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 295.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 157.0,
+      "oldpeak": 0.6,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.04034160024142865,
+    "clinical_proba": 0.04959182080421429
+  },
+  {
+    "inputs": {
+      "age": 43.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 115.0,
+      "chol": 303.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 181.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5116401695924394,
+    "clinical_proba": 0.18838305427699611
+  },
+  {
+    "inputs": {
+      "age": 42.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 209.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 173.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.018290102946906986,
+    "clinical_proba": 0.017076976163932688
+  },
+  {
+    "inputs": {
+      "age": 67.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 106.0,
+      "chol": 223.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 142.0,
+      "oldpeak": 0.3,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.31134585481078303,
+    "clinical_proba": 0.34925563933867565
+  },
+  {
+    "inputs": {
+      "age": 76.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 140.0,
+      "chol": 197.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 1.0,
+      "thalach": 116.0,
+      "oldpeak": 1.1,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.15360698027146102,
+    "clinical_proba": 0.21967795235716558
+  },
+  {
+    "inputs": {
+      "age": 70.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 156.0,
+      "chol": 245.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 143.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.447957400421403,
+    "clinical_proba": 0.3074815916782356
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 124.0,
+      "chol": 261.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 141.0,
+      "oldpeak": 0.3,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6114125759916811,
+    "clinical_proba": 0.4319830540761272
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 118.0,
+      "chol": 242.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 149.0,
+      "oldpeak": 0.3,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.05418094451240614,
+    "clinical_proba": 0.20608687133767062
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 136.0,
+      "chol": 319.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.3208939437906029,
+    "clinical_proba": 0.345402121979328
+  },
+  {
+    "inputs": {
+      "age": 60.0,
+      "sex": 0.0,
+      "cp": 1.0,
+      "trestbps": 150.0,
+      "chol": 240.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 171.0,
+      "oldpeak": 0.9,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.26836221166346386,
+    "clinical_proba": 0.11499867053558029
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 120.0,
+      "chol": 226.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 169.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1656739129984277,
+    "clinical_proba": 0.022500344912580572
+  },
+  {
+    "inputs": {
+      "age": 61.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 138.0,
+      "chol": 166.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 125.0,
+      "oldpeak": 3.6,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.8780724144286078,
+    "clinical_proba": 0.8674469905094903
+  },
+  {
+    "inputs": {
+      "age": 42.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 136.0,
+      "chol": 315.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 125.0,
+      "oldpeak": 1.8,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.8487523260043239,
+    "clinical_proba": 0.8466513822229431
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 126.0,
+      "chol": 218.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 134.0,
+      "oldpeak": 2.2,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.4978178110841817,
+    "clinical_proba": 0.7586794146032101
+  },
+  {
+    "inputs": {
+      "age": 40.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 152.0,
+      "chol": 223.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 181.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.507200047511954,
+    "clinical_proba": 0.4511627134012961
+  },
+  {
+    "inputs": {
+      "age": 42.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 180.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 150.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1291808280551488,
+    "clinical_proba": 0.09186782054789289
+  },
+  {
+    "inputs": {
+      "age": 61.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 207.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 138.0,
+      "oldpeak": 1.9,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8372242439384934,
+    "clinical_proba": 0.9294499274482826
+  },
+  {
+    "inputs": {
+      "age": 66.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 160.0,
+      "chol": 228.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 138.0,
+      "oldpeak": 2.3,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.667068095070811,
+    "clinical_proba": 0.5541174354254851
+  },
+  {
+    "inputs": {
+      "age": 46.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 311.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 120.0,
+      "oldpeak": 1.8,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.834410800373321,
+    "clinical_proba": 0.9542907727592324
+  },
+  {
+    "inputs": {
+      "age": 71.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 112.0,
+      "chol": 149.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 125.0,
+      "oldpeak": 1.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.32905329545020906,
+    "clinical_proba": 0.32486733021020975
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 134.0,
+      "chol": 204.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 162.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.485257221667429,
+    "clinical_proba": 0.44395138329630024
+  },
+  {
+    "inputs": {
+      "age": 64.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 170.0,
+      "chol": 227.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 155.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.42920620600664344,
+    "clinical_proba": 0.36247127476552693
+  },
+  {
+    "inputs": {
+      "age": 66.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 146.0,
+      "chol": 278.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.16983671910097364,
+    "clinical_proba": 0.2670450189888036
+  },
+  {
+    "inputs": {
+      "age": 39.0,
+      "sex": 0.0,
+      "cp": 3.0,
+      "trestbps": 138.0,
+      "chol": 220.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 152.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.04038571112455852,
+    "clinical_proba": 0.07126609540644065
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 154.0,
+      "chol": 232.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 164.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.5362963560842976,
+    "clinical_proba": 0.4767983278116792
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 197.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 131.0,
+      "oldpeak": 0.6,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.3601451855436656,
+    "clinical_proba": 0.21757777310408907
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 110.0,
+      "chol": 335.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 143.0,
+      "oldpeak": 3.0,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8239219335879037,
+    "clinical_proba": 0.9267889292080469
+  },
+  {
+    "inputs": {
+      "age": 47.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 130.0,
+      "chol": 253.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 179.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.13566202398519592,
+    "clinical_proba": 0.023331196087549397
+  },
+  {
+    "inputs": {
+      "age": 55.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 128.0,
+      "chol": 205.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 1.0,
+      "thalach": 130.0,
+      "oldpeak": 2.0,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.6965780192204626,
+    "clinical_proba": 0.9482406774512039
+  },
+  {
+    "inputs": {
+      "age": 35.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 122.0,
+      "chol": 192.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 174.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.09352808252935926,
+    "clinical_proba": 0.016466959961356747
+  },
+  {
+    "inputs": {
+      "age": 61.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 148.0,
+      "chol": 203.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 161.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7518880562307817,
+    "clinical_proba": 0.7152225570488998
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 114.0,
+      "chol": 318.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 1.0,
+      "thalach": 140.0,
+      "oldpeak": 4.4,
+      "slope": 3.0,
+      "ca": 3.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.6996682197975068,
+    "clinical_proba": 0.8717125814931542
+  },
+  {
+    "inputs": {
+      "age": 58.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 170.0,
+      "chol": 225.0,
+      "fbs": 1.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 146.0,
+      "oldpeak": 2.8,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.8132723384210102,
+    "clinical_proba": 0.9243168706293706
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 221.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 163.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.16188674936828623,
+    "clinical_proba": 0.2055212865518582
+  },
+  {
+    "inputs": {
+      "age": 56.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 240.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 169.0,
+      "oldpeak": 0.0,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.20155523212239967,
+    "clinical_proba": 0.07458167050060377
+  },
+  {
+    "inputs": {
+      "age": 67.0,
+      "sex": 1.0,
+      "cp": 3.0,
+      "trestbps": 152.0,
+      "chol": 212.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 150.0,
+      "oldpeak": 0.8,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.4642399354940662,
+    "clinical_proba": 0.45123193844068554
+  },
+  {
+    "inputs": {
+      "age": 55.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 132.0,
+      "chol": 342.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 166.0,
+      "oldpeak": 1.2,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.1016400375771939,
+    "clinical_proba": 0.06547394225388603
+  },
+  {
+    "inputs": {
+      "age": 44.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 120.0,
+      "chol": 169.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 144.0,
+      "oldpeak": 2.8,
+      "slope": 3.0,
+      "ca": 0.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.7739993887415823,
+    "clinical_proba": 0.7593302195749613
+  },
+  {
+    "inputs": {
+      "age": 63.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 187.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 2.0,
+      "thalach": 144.0,
+      "oldpeak": 4.0,
+      "slope": 1.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8689536521864177,
+    "clinical_proba": 0.9187116795850346
+  },
+  {
+    "inputs": {
+      "age": 63.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 124.0,
+      "chol": 197.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 136.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.7174422229464199,
+    "clinical_proba": 0.5073531552297031
+  },
+  {
+    "inputs": {
+      "age": 41.0,
+      "sex": 1.0,
+      "cp": 2.0,
+      "trestbps": 120.0,
+      "chol": 157.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 182.0,
+      "oldpeak": 0.0,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.13745540213136886,
+    "clinical_proba": 0.015807061888415196
+  },
+  {
+    "inputs": {
+      "age": 59.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 164.0,
+      "chol": 176.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 90.0,
+      "oldpeak": 1.0,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 6.0
+    },
+    "basic_proba": 0.6878111232607986,
+    "clinical_proba": 0.9015679061364047
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 0.0,
+      "cp": 4.0,
+      "trestbps": 140.0,
+      "chol": 241.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 123.0,
+      "oldpeak": 0.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7128145177632345,
+    "clinical_proba": 0.6911018388440651
+  },
+  {
+    "inputs": {
+      "age": 45.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 110.0,
+      "chol": 264.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 132.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 0.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.28950167530748905,
+    "clinical_proba": 0.5749453552768181
+  },
+  {
+    "inputs": {
+      "age": 68.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 144.0,
+      "chol": 193.0,
+      "fbs": 1.0,
+      "exang": 0.0,
+      "restecg": 0.0,
+      "thalach": 141.0,
+      "oldpeak": 3.4,
+      "slope": 2.0,
+      "ca": 2.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.7054044782734646,
+    "clinical_proba": 0.8609952145735814
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 1.0,
+      "cp": 4.0,
+      "trestbps": 130.0,
+      "chol": 131.0,
+      "fbs": 0.0,
+      "exang": 1.0,
+      "restecg": 0.0,
+      "thalach": 115.0,
+      "oldpeak": 1.2,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 7.0
+    },
+    "basic_proba": 0.8329744930423589,
+    "clinical_proba": 0.9355882687573867
+  },
+  {
+    "inputs": {
+      "age": 57.0,
+      "sex": 0.0,
+      "cp": 2.0,
+      "trestbps": 130.0,
+      "chol": 236.0,
+      "fbs": 0.0,
+      "exang": 0.0,
+      "restecg": 2.0,
+      "thalach": 174.0,
+      "oldpeak": 0.0,
+      "slope": 2.0,
+      "ca": 1.0,
+      "thal": 3.0
+    },
+    "basic_proba": 0.36346540982095776,
+    "clinical_proba": 0.37588218418578345
+  }
+]
